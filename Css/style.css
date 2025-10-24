@@ -1,0 +1,372 @@
+/* variabels */
+:root{
+    --prim-color: #ce1211;
+}
+
+
+/* start home css */
+.navbar .navbar-toggler{
+  color: white;
+  font-size: 25px;
+  border-color: white;
+}
+.navbar .navbar-toggler:focus{
+  box-shadow: none;
+}
+.navbar .navbar-toggler[aria-expanded="true"]{
+  border:2px solid var(--prim-color);
+  
+  
+}
+
+.main-btn{
+  background-color: var(--prim-color);
+    transition: 0.5s;
+  }
+.navdiv a{
+  transition: 0.5s;
+}
+.navdiv a:hover{
+  
+color: var(--prim-color) !important ;
+transform: scale(1.09);
+text-shadow: 0px 0px 15px #ce1111b6; 
+}
+.main-btn:hover{
+  background-color: #ffffff;
+  color: var(--prim-color) !important ;
+  transform: scale(1.1);
+  box-shadow: 0px 0px 5px #ce1111b6;
+  /* border: 3px solid var(--prim-color);  */
+}
+.hero{
+  height: auto;
+}
+.hero-photo{
+  margin-top: 60px;
+  opacity: 0;
+  transform: translateY(-100px); 
+  animation: dropDown 1s ease-out forwards, floatUpDown 2s ease-in-out infinite;
+  animation-delay: 0s, 1s;
+}
+.sup-btn{
+  border: 2px solid var(--prim-color) !important ;
+  transition: 0.5s;
+  color: var(--prim-color);
+}
+
+.sup-btn:hover {
+  background-color: var(--prim-color) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0px 0px 5px #00000098 !important;
+  transform: scale(1.1);
+}
+
+
+.sup-btn:hover i {
+  color: #ffffff !important;
+  transform: scale(1.1);
+}
+@keyframes dropDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes floatUpDown {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+/* end home css */
+/* start About us */
+.about-us{
+  margin-top: 5rem;
+}
+.all-sec h6 span{
+  color: var(--prim-color) !important ;
+}
+.about-img img{
+  width: 100%;
+}
+/* end About us */
+
+/* start why us section */
+.main-card{
+  background-color: var(--prim-color) !important;
+}
+.learn-btn{
+  transition: 0.5s;
+  
+}
+.learn-btn:hover{
+transform: scale(1.09);
+background-color: #ffffff;
+color: var(--prim-color) !important ;
+box-shadow: 0px 0px 9px #ffffff98 !important;
+}
+.sup-card i {
+  background-color: var(--prim-color);
+  color: #ffffff;
+
+}
+.card{
+  transition: 0.5S;
+}
+.card:hover{
+  transform: scaleY(1.09);
+  box-shadow: 0px 0px 9px #00000098 !important;
+}
+.status{
+  position: relative;
+  background-image: url(/img/stats-bg.jpg);
+  background-size: cover; 
+  background-position: center;
+  height: 250px; 
+  
+}
+.status .overlay{
+  position: absolute;
+  top:0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0 ,0 , 0 , 0.7);
+  z-index: 0;
+}
+.hero-div{
+  padding-top: 7rem;
+}
+/* end why us section */
+/* start menu section  */
+h6 span,p span{
+  color: var(--prim-color) !important ;
+}
+.nav-link.active {
+  background-color: var(--prim-color) !important ;
+  color: white !important ;
+  border: none;
+}
+.nav-link {
+  color: #555;
+  transition: 0.5s;
+}
+.nav-link:hover{
+  color : var(--prim-color) !important ;
+text-shadow: 0px 0px 15px #ce1111b6;
+  transform: scale(1.06);
+}
+.nav-link.active:hover{
+  color: #ffffff !important ;
+  text-shadow: 0px 0px 15px #ce1111b6;
+  transform: scale(1.06);
+}
+.tab-pane img{
+transition: 0.5s;  
+}
+.tab-pane img:hover{
+transform: scale(1.06);
+}
+/* end menu section  */
+.client-reviews{
+  background-color: #eff7fa;
+}
+.review-item {
+  max-width: 600px;
+  margin: auto;
+  margin-top: 7rem;
+}
+
+
+
+
+ 
+  #carouselExampleCaptions .carousel-inner {
+    min-height: 300px !important; 
+  }
+
+ 
+  #carouselExampleCaptions {
+    position: relative;
+  }
+  #carouselExampleCaptions .carousel-indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 35.5%;
+    transform: translateX(-50%);
+  }
+
+/* Gallery Section Styles */
+.gallery-img-small {
+  height: 320px;
+  object-fit: cover;
+}
+.gallery-img-box {
+  overflow: hidden;
+  border-radius: 10px;
+  min-height: 220px;
+}
+.gallery-overlay {
+  background: rgba(0,0,0,0.55);
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+.gallery-img-box:hover .gallery-overlay {
+  background: rgba(0,0,0,0.7);
+}
+.gallery-overlay h5 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.gallery-overlay .text-danger {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.gallery-overlay .small {
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+/* Chefs Section Styles */
+.chef-img {
+  height: 270px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  width: 100%;
+  display: block;
+}
+.svg-shape {
+  line-height: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.card {
+  border-radius: 12px;
+}
+.card-body {
+
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+.ch .card {
+  margin-bottom: 20px;
+}
+@media (max-width: 991px) {
+  .chef-img {
+    height: 220px;
+  }
+}
+/* Final Reservation Section Styles */
+.final-reservation-img {
+  max-height: 350px;
+  object-fit: cover;
+  min-width: 420px;
+}
+#final-reservation-section form .form-control {
+  border-radius: 8px;
+  box-shadow: none;
+}
+#final-reservation-section form textarea.form-control {
+  resize: vertical;
+}
+@media (max-width: 991.98px) {
+  .final-reservation-img {
+    max-height: 250px;
+    min-width: 120px;
+  }
+}
+@media (max-width: 767.98px) {
+  .final-reservation-img {
+    max-width: 100%;
+    min-width: 0;
+    margin-bottom: 1rem;
+  }
+  #final-reservation-section .row.g-4.align-items-stretch {
+    flex-direction: column;
+  }
+}
+.scroll-toggle-btn {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 9999;
+  background: var(--prim-color);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+  font-size: 1.6rem;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+  outline: none;
+}
+.scroll-toggle-btn:hover {
+  background: #a80e0e;
+  transform: scale(1.08);
+}
+.scroll-toggle-btn i {
+  pointer-events: none;
+}
+@media (max-width: 767.98px) {
+  .scroll-toggle-btn {
+    right: 16px;
+    bottom: 16px;
+    width: 46px;
+    height: 46px;
+    font-size: 1.2rem;
+  }
+  body{
+    overflow-x: hidden;
+  }
+}
+.cardd{
+  transition: 0.5s;
+
+}
+.cardd:hover{
+  transform: scale(1.09);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+.icon-d{
+  background-color: var(--prim-color) !important;
+}
+.social-ico{
+  transition: 0.5s;
+
+}
+.social-ico:hover{
+  background-color: var(--prim-color) !important;
+  transform: scale(1.05);
+}
+
+/* منع أي overflow-x نهائياً على كل الشاشات */
+html, body {
+  overflow-x: hidden !important;
+}
+
+/* إصلاح مشاكل Bootstrap row لو فيه margin سالب */
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* إصلاح مشاكل container-fluid لو فيه padding كبير */
+.container-fluid {
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* لو فيه عنصر كبير جداً داخل أي سكشن، خليه يلف تلقائي */
+section, .container, .container-fluid {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
